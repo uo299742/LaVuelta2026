@@ -83,8 +83,20 @@ div:has(search) {
     flex-direction: row;
     align-items: center;
     justify-self: end;
+    gap: 0.5em;
     padding: 0.5em;
     margin: 0.5em;
+}
+
+/* Especificidad: 011 */
+input[type="search"] {
+    min-height: 2em;
+}
+
+/* Especificidad: 003 */
+div:has(search) > a {
+    display: inline-block;
+    padding: 0.25em;
 }
 
 /* Especificidad: 001 */
@@ -225,6 +237,4 @@ form > fieldset > button {
 main > section > div {
     height: 400px;
 }
-
-
 
