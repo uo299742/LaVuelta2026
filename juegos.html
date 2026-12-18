@@ -1,0 +1,197 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Juegos</title>
+
+    <meta name="author" content="Jean Carlo Garzón Ramírez" />
+    <meta name="description" content="Documento juegos del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    <link rel="icon" href="multimedia/ciclista-favicon.png" />
+
+    <script src="js/formulario.js" defer></script>
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de juegos.html  -->
+    <header>
+        <h1><a href="index.html" title="Página principal">LaVuelta2026</a></h1>
+
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+
+        <nav>
+            <a href="index.html"
+                title="Página principal">
+                Inicio
+            </a>
+            <a href="ciclista.html"
+                title="Información del ciclista">
+                Ciclista
+            </a>
+            <a href="equipo.html"
+                title="Información del equipo">
+                Equipo
+            </a>
+            <a href="etapa.html"
+                title="Información de la etapa">
+                Etapa
+            </a>
+            <a href="meteorologia.html"
+                title="Informacion de la meteorologia">
+                Meteorología
+            </a>
+            <a href="clasificaciones.php"
+                title="Clasificaciones">
+                Clasificaciones
+            </a>
+            <a href="juegos.html" aria-current="page"
+                title="Juego de preguntas">
+                Juegos
+            </a>
+            <a href="ayuda.html"
+                title="Ayuda del proyecto">
+                Ayuda
+            </a>
+        </nav>
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+
+        <a href="php/admin.php"
+            title="Administración">
+            <img src="multimedia/admin.png" alt="icono admin"
+                width="16" height="16" />
+            Admin
+        </a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página principal">Inicio</a></li>
+            <li>&gt;&gt;</li>
+            <li>Juegos</li>
+        </ol>
+    </nav>
+
+    <main>
+
+    <h2>Juegos</h2>
+
+    <h3>¿Conoces la etapa?</h3>
+
+
+    <p>
+        Este juego contiene preguntas sobre la etapa 10 de la Vuelta España
+    </p>
+
+    <form>
+
+        <fieldset>
+
+            <legend>Etapa 10: Alcaraz - Elche de la Sierra</legend>
+
+            <label for="numeroEtapa">Número de etapa:</label>
+            <input type="number" id="numeroEtapa" name="numeroEtapa" min="1" max="21" />
+
+            <label for="fechaEtapa">Fecha de la etapa:</label>
+            <input type="date" id="fechaEtapa" name="fechaEtapa" />
+
+            <label for="salida">Ciudad de salida:</label>
+            <select id="salida" name="salida">
+                <option>Seleccione una opción</option>
+                <option>Granada</option>
+                <option>Oviedo</option>
+                <option>Madrid</option>
+                <option>Alcaraz</option>
+            </select>
+
+            <label for="meta">Ciudad de llegada:</label>
+            <select id="meta" name="meta">
+                <option>Seleccione una opción</option>
+                <option>Madrid</option>
+                <option>Elche de la Sierra</option>
+                <option>Oviedo</option>
+                <option>León</option>
+            </select>
+
+            <fieldset>
+                <legend>Tipo de etapa:</legend>
+                <input type="radio" id="llana" name="tipoEtapa" value="Llana" />
+                <label for="llana">Llana</label>
+                <input type="radio" id="media" name="tipoEtapa" value="Media montaña" />
+                <label for="media">Media montaña</label>
+                <input type="radio" id="montana" name="tipoEtapa" value="Montaña" />
+                <label for="montana">Montaña</label>
+                <input type="radio" id="cri" name="tipoEtapa" value="Contrarreloj individual" />
+                <label for="cri">Contrarreloj individual</label>
+                <input type="radio" id="cre" name="tipoEtapa" value="Contrarreloj por equipos" />
+                <label for="cre">Contrarreloj por equipos</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Hitos presentes:</legend>
+                <input type="radio" id="puerto" name="hitos" value="Puerto de montaña" />
+                <label for="puerto">Puerto de montaña</label>
+                <input type="radio" id="especial" name="hitos" value="Puerto categoría especial" />
+                <label for="especial">Puerto categoría especial</label>
+                <input type="radio" id="sprinti" name="hitos" value="Sprint intermedio" />
+                <label for="sprinti">Sprint intermedio</label>
+                <input type="radio" id="sprintb" name="hitos" value="Sprint bonificado" />
+                <label for="sprintb">Sprint bonificado</label>
+                <input type="radio" id="sinhitos" name="hitos" value="Sin hitos" />
+                <label for="sinhitos">Sin hitos</label>
+            </fieldset>
+
+            <label for="dureza">Valoración de la dureza:</label>
+            <input type="range" id="dureza" name="dureza" min="1" max="10" />
+
+            <label for="longitud">Longitud de la etapa (km):</label>
+            <input type="number" id="longitud" name="longitud" step="0.1" />
+
+            <label for="desnivel">Desnivel acumulado:</label>
+            <input type="number" id="desnivel" name="desnivel" />
+
+            <label for="descripcion">Descripción de la etapa:</label>
+            <textarea id="descripcion" name="descripcion" rows="5" cols="40"></textarea>
+
+            <label for="participante">Nombre del participante:</label>
+            <input type="text" id="participante" name="participante" />
+
+            <button type="submit">Enviar respuestas</button>
+
+        </fieldset>
+
+    </form>
+
+    </main>
+
+    <footer>
+
+        <p>Jean Carlo Garzón Ramírez</p>
+
+        <address>
+            <a href="mailto:uo299742@uniovi.es">
+                uo299742@uniovi.es
+            </a>
+        </address>
+
+    </footer>
+</body>
+</html>

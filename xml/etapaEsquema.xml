@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etapa xmlns="http://www.uniovi.es" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.uniovi.es etapa.xsd">
+    <numero>10</numero>
+    <nombre>Alcaraz a Elche de la Sierra</nombre>
+    <longitudEtapa unidad="km">184.7</longitudEtapa>
+    <fecha>2026-09-01</fecha>
+    <tiempoGanador>04:07:41</tiempoGanador>
+    <velocidadMedia unidad="km/h">44.74</velocidadMedia>
+    <desnivel unidad="m">2991</desnivel>
+
+    <ciudadInicio>Alcaraz</ciudadInicio>
+    <coordenadasSalida>
+        <longitud unidad="°">-2.49</longitud>
+        <latitud unidad="°">38.67</latitud>
+        <altitud unidad="m">839</altitud>
+    </coordenadasSalida>
+
+    <ciudadFin>Elche de la Sierra</ciudadFin>
+    <coordenadasMeta>
+        <longitud unidad="°">-2.05</longitud>
+        <latitud unidad="°">38.45</latitud>
+        <altitud unidad="m">644</altitud>
+    </coordenadasMeta>
+
+    <tipoEtapa>Media Montaña</tipoEtapa>
+
+    <referencias>
+        <referencia>https://www.lavuelta.es</referencia>
+        <referencia>http://www.alcaraz.es</referencia>
+        <referencia>http://www.elchedelasierra.es</referencia>
+    </referencias>
+
+    <fotos>
+        <foto>multimedia/salida.jpg</foto>
+        <foto>multimedia/meta.jpg</foto>
+        <foto>multimedia/puerto-ayna.jpg</foto>
+    </fotos>
+
+    <videos>
+        <video>multimedia/etapa10.mp4</video>
+    </videos>
+
+    <podcasts>
+        <podcast>multimedia/etapa10.mp3</podcast>
+    </podcasts>
+
+    <hitos>
+        <hito tipo="Puerto de 3a categoria">
+            <nombre>Puerto del Peralejo</nombre>
+            <distancia unidad="km">47.6</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.282386</longitud>
+                <latitud unidad="grados">38.491393</latitud>
+                <altitud unidad="m">1132</altitud>
+            </coordenadas>
+        </hito>
+        <hito tipo="Puerto de 3a categoria">
+            <nombre>Puerto de Ayna</nombre>
+            <distancia unidad="km">86.3</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.071219</longitud>
+                <latitud unidad="grados">38.553703</latitud>
+                <altitud unidad="m">950</altitud>
+            </coordenadas>
+        </hito>
+        <hito tipo="Sprint Intermedio Bonificado">
+            <nombre>Hellin</nombre>
+            <distancia unidad="km">125.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-1.703404</longitud>
+                <latitud unidad="grados">38.519768</latitud>
+                <altitud unidad="m">546</altitud>
+            </coordenadas>
+        </hito>
+        <hito tipo="Puerto de 3a categoria">
+            <nombre>Puerto de Socovos</nombre>
+            <distancia unidad="km">163.3</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-1.981342</longitud>
+                <latitud unidad="grados">38.331362</latitud>
+                <altitud unidad="m">782</altitud>
+            </coordenadas>
+        </hito>
+    </hitos>
+
+    <puntosAnonimos>
+        <punto>
+            <distancia unidad="km">1.2</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.5</longitud>
+                <latitud unidad="grados">38.675</latitud>
+                <altitud unidad="m">860</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">5.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.545594</longitud>
+                <latitud unidad="grados">38.664487</latitud>
+                <altitud unidad="m">875</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">9.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.565376</longitud>
+                <latitud unidad="grados">38.646855</latitud>
+                <altitud unidad="m">890</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">14.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.567363</longitud>
+                <latitud unidad="grados">38.626904</latitud>
+                <altitud unidad="m">850</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">17.5</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.554157</longitud>
+                <latitud unidad="grados">38.616498</latitud>
+                <altitud unidad="m">840</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">21.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.561427</longitud>
+                <latitud unidad="grados">38.611505</latitud>
+                <altitud unidad="m">830</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">26.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.500674</longitud>
+                <latitud unidad="grados">38.552217</latitud>
+                <altitud unidad="m">890</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">33.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.4200</longitud>
+                <latitud unidad="grados">38.5000</latitud>
+                <altitud unidad="m">964</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">40.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.358952</longitud>
+                <latitud unidad="grados">38.483374</latitud>
+                <altitud unidad="m">1020</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">44.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.317997</longitud>
+                <latitud unidad="grados">38.492999</latitud>
+                <altitud unidad="m">1080</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">46.8</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.282669</longitud>
+                <latitud unidad="grados">38.491379</latitud>
+                <altitud unidad="m">1120</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">53.5</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.220161</longitud>
+                <latitud unidad="grados">38.484316</latitud>
+                <altitud unidad="m">920</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">58.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.204180</longitud>
+                <latitud unidad="grados">38.519643</latitud>
+                <altitud unidad="m">810</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">64.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.152130</longitud>
+                <latitud unidad="grados">38.527774</latitud>
+                <altitud unidad="m">750</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">69.7</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.104968</longitud>
+                <latitud unidad="grados">38.538089</latitud>
+                <altitud unidad="m">720</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">76.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.120635</longitud>
+                <latitud unidad="grados">38.546988</latitud>
+                <altitud unidad="m">740</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">80.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.072114</longitud>
+                <latitud unidad="grados">38.554783</latitud>
+                <altitud unidad="m">830</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">88.3</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.027016</longitud>
+                <latitud unidad="grados">38.594468</latitud>
+                <altitud unidad="m">950</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">95.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-1.945645</longitud>
+                <latitud unidad="grados">38.553226</latitud>
+                <altitud unidad="m">680</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">125.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-1.703510</longitud>
+                <latitud unidad="grados">38.519584</latitud>
+                <altitud unidad="m">546</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">130.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-1.738508</longitud>
+                <latitud unidad="grados">38.493725</latitud>
+                <altitud unidad="m">510</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">133.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-1.776282</longitud>
+                <latitud unidad="grados">38.474861</latitud>
+                <altitud unidad="m">530</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">138.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-1.814265</longitud>
+                <latitud unidad="grados">38.441241</latitud>
+                <altitud unidad="m">590</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">141.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-1.845080</longitud>
+                <latitud unidad="grados">38.441655</latitud>
+                <altitud unidad="m">650</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">151.5</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-1.931373</longitud>
+                <latitud unidad="grados">38.416526</latitud>
+                <altitud unidad="m">680</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">163.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-1.991943</longitud>
+                <latitud unidad="grados">38.337088</latitud>
+                <altitud unidad="m">782</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">166.5</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.012308</longitud>
+                <latitud unidad="grados">38.354588</latitud>
+                <altitud unidad="m">730</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">175.0</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.010548</longitud>
+                <latitud unidad="grados">38.411749</latitud>
+                <altitud unidad="m">770</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">178.5</distancia>
+            <coordenadas>
+                <longitud unidad="grados">-2.021578</longitud>
+                <latitud unidad="grados">38.426792</latitud>
+                <altitud unidad="m">790</altitud>
+            </coordenadas>
+        </punto>
+
+    </puntosAnonimos>
+    
+    <clasificacionEtapa>
+        <corredor posicion="1">
+            <nombreCorredor>B. Tronchon</nombreCorredor>
+            <tiempo>04:07:41</tiempo>
+        </corredor>
+        <corredor posicion="2">
+            <nombreCorredor>M. Cort Nielsen</nombreCorredor>
+            <tiempo>+00:00:00</tiempo>
+        </corredor>
+        <corredor posicion="3">
+            <nombreCorredor>T. Nys</nombreCorredor>
+            <tiempo>+00:00:00</tiempo>
+        </corredor>
+    </clasificacionEtapa>
+    
+    <clasificacionGeneral>
+        <corredor posicion="1">
+            <nombreCorredor>E. Mas</nombreCorredor>
+            <tiempo>32:41:44</tiempo>
+        </corredor>
+        <corredor posicion="2">
+            <nombreCorredor>P. Roglic</nombreCorredor>
+            <tiempo>+00:01:18</tiempo>
+        </corredor>
+        <corredor posicion="3">
+            <nombreCorredor>F. Gall</nombreCorredor>
+            <tiempo>+00:01:39</tiempo>
+        </corredor>
+    </clasificacionGeneral>
+    
+    <clasificacionEquipos>
+        <equipo posicion="1">
+            <nombreEquipo>Decathlon CMA CGM Team</nombreEquipo>
+            <tiempo>98:22:04</tiempo>
+        </equipo>
+        <equipo posicion="2">
+            <nombreEquipo>Netcompany Ineos Cycling Team</nombreEquipo>
+            <tiempo>+00:42:55</tiempo>
+        </equipo>
+        <equipo posicion="3">
+            <nombreEquipo>XDS Astana Team</nombreEquipo>
+            <tiempo>+00:50:12</tiempo>
+        </equipo>
+    </clasificacionEquipos>
+</etapa>

@@ -1,0 +1,78 @@
+<!ELEMENT etapa (numero, nombre, longitudEtapa, fecha, tiempoGanador,
+                 velocidadMedia, desnivel, ciudadInicio, coordenadasSalida,
+                 ciudadFin, coordenadasMeta, tipoEtapa, referencias, fotos,
+                 videos, podcasts, hitos, puntosAnonimos, clasificacionEtapa,
+                 clasificacionGeneral, clasificacionEquipos)>
+
+<!ELEMENT numero (#PCDATA)>
+
+<!ELEMENT nombre (#PCDATA)>
+
+<!ELEMENT longitudEtapa (#PCDATA)>
+<!ATTLIST longitudEtapa unidad CDATA #REQUIRED>
+
+<!ELEMENT fecha (#PCDATA)>
+
+<!ELEMENT tiempoGanador (#PCDATA)>
+
+<!ELEMENT velocidadMedia (#PCDATA)>
+<!ATTLIST velocidadMedia unidad CDATA #REQUIRED>
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidad CDATA #REQUIRED>
+
+<!ELEMENT ciudadInicio (#PCDATA)>
+
+<!ELEMENT coordenadasSalida (longitud, latitud, altitud)>
+
+<!ELEMENT ciudadFin (#PCDATA)>
+
+<!ELEMENT coordenadasMeta (longitud, latitud, altitud)>
+
+<!ELEMENT tipoEtapa (#PCDATA)>
+
+<!ELEMENT referencias (referencia, referencia, referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+
+<!ELEMENT fotos (foto+)>
+<!ELEMENT foto (#PCDATA)>
+
+<!ELEMENT videos (video+)>
+<!ELEMENT video (#PCDATA)>
+
+<!ELEMENT podcasts (podcast+)>
+<!ELEMENT podcast (#PCDATA)>
+
+<!ELEMENT hitos (hito*)>
+<!ELEMENT hito (nombre, distancia, coordenadas)>
+<!ATTLIST hito tipo CDATA #REQUIRED>
+
+<!ELEMENT puntosAnonimos (punto*)>
+<!ELEMENT punto (distancia, coordenadas)>
+
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia unidad CDATA #REQUIRED>
+
+<!ELEMENT coordenadas (longitud, latitud, altitud)>
+
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud unidad CDATA #REQUIRED>
+
+<!ELEMENT latitud (#PCDATA)>
+<!ATTLIST latitud unidad CDATA #REQUIRED>
+
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud unidad CDATA #REQUIRED>
+
+<!ELEMENT clasificacionEtapa (corredor, corredor, corredor)>
+<!ELEMENT clasificacionGeneral (corredor, corredor, corredor)>
+<!ELEMENT corredor (nombreCorredor, tiempo)>
+<!ATTLIST corredor posicion CDATA #REQUIRED>
+<!ELEMENT nombreCorredor (#PCDATA)>
+
+<!ELEMENT clasificacionEquipos (equipo, equipo, equipo)>
+<!ELEMENT equipo (nombreEquipo, tiempo)>
+<!ATTLIST equipo posicion CDATA #REQUIRED>
+<!ELEMENT nombreEquipo (#PCDATA)>
+
+<!ELEMENT tiempo (#PCDATA)>

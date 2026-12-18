@@ -1,0 +1,390 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Style id="rojo">
+      <IconStyle>
+        <color>ff0000ff</color>
+      </IconStyle>
+    </Style>
+    <Style id="verde">
+      <IconStyle>
+        <color>ff00ff00</color>
+      </IconStyle>
+    </Style>
+    <Style id="azul">
+      <IconStyle>
+        <color>ffff0000</color>
+      </IconStyle>
+    </Style>
+    <Style id="amarillo">
+      <IconStyle>
+        <color>ff00ffff</color>
+      </IconStyle>
+    </Style>
+    <Placemark>
+      <name>Alcaraz</name>
+      <description>Salida</description>
+      <styleUrl>#rojo</styleUrl>
+      <Point>
+        <coordinates>-2.49,38.67,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Elche de la Sierra</name>
+      <description>Meta</description>
+      <styleUrl>#rojo</styleUrl>
+      <Point>
+        <coordinates>-2.05,38.45,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto del Peralejo</name>
+      <description>Puerto de 3a categoria</description>
+      <styleUrl>#verde</styleUrl>
+      <Point>
+        <coordinates>-2.282386,38.491393,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de Ayna</name>
+      <description>Puerto de 3a categoria</description>
+      <styleUrl>#verde</styleUrl>
+      <Point>
+        <coordinates>-2.071219,38.553703,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hellin</name>
+      <description>Sprint Intermedio Bonificado</description>
+      <styleUrl>#azul</styleUrl>
+      <Point>
+        <coordinates>-1.703404,38.519768,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de Socovos</name>
+      <description>Puerto de 3a categoria</description>
+      <styleUrl>#verde</styleUrl>
+      <Point>
+        <coordinates>-1.981342,38.331362,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>1.2 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.5,38.675,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>5.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.545594,38.664487,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>9.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.565376,38.646855,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>14.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.567363,38.626904,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>17.5 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.554157,38.616498,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>21.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.561427,38.611505,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>26.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.500674,38.552217,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>33.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.4200,38.5000,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>40.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.358952,38.483374,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>44.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.317997,38.492999,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>46.8 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.282669,38.491379,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>53.5 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.220161,38.484316,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>58.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.204180,38.519643,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>64.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.152130,38.527774,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>69.7 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.104968,38.538089,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>76.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.120635,38.546988,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>80.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.072114,38.554783,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>88.3 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.027016,38.594468,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>95.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-1.945645,38.553226,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>125.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-1.703510,38.519584,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>130.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-1.738508,38.493725,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>133.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-1.776282,38.474861,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>138.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-1.814265,38.441241,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>141.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-1.845080,38.441655,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>151.5 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-1.931373,38.416526,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>163.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-1.991943,38.337088,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>166.5 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.012308,38.354588,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>175.0 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.010548,38.411749,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto anonimo</name>
+      <description>178.5 km</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-2.021578,38.426792,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <name>Ruta etapa 10</name>
+    <Placemark>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellation>1</tessellation>
+        <coordinates>-2.49,38.67,0
+-2.5,38.675,0
+-2.545594,38.664487,0
+-2.565376,38.646855,0
+-2.567363,38.626904,0
+-2.554157,38.616498,0
+-2.561427,38.611505,0
+-2.500674,38.552217,0
+-2.4200,38.5000,0
+-2.358952,38.483374,0
+-2.317997,38.492999,0
+-2.282669,38.491379,0
+-2.282386,38.491393,0
+-2.220161,38.484316,0
+-2.204180,38.519643,0
+-2.152130,38.527774,0
+-2.104968,38.538089,0
+-2.120635,38.546988,0
+-2.072114,38.554783,0
+-2.071219,38.553703,0
+-2.027016,38.594468,0
+-1.945645,38.553226,0
+-1.703510,38.519584,0
+-1.703404,38.519768,0
+-1.738508,38.493725,0
+-1.776282,38.474861,0
+-1.814265,38.441241,0
+-1.845080,38.441655,0
+-1.931373,38.416526,0
+-1.991943,38.337088,0
+-1.981342,38.331362,0
+-2.012308,38.354588,0
+-2.010548,38.411749,0
+-2.021578,38.426792,0
+-2.05,38.45,0
+</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </LineString>
+      <Style>
+        <LineStyle>
+          <color>#ff0000ff</color>
+          <width>5</width>
+        </LineStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>

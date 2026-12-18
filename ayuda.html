@@ -1,0 +1,174 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Ayuda</title>
+
+    <meta name="author" content="Jean Carlo Garzón Ramírez" />
+    <meta name="description" content="Documento ayuda del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    <link rel="icon" href="multimedia/ciclista-favicon.png" />
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ayuda.html  -->
+    <header>
+        <h1><a href="index.html" title="Página principal">LaVuelta2026</a></h1>
+
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+
+        <nav>
+            <a href="index.html"
+                title="Página principal">
+                Inicio
+            </a>
+            <a href="ciclista.html"
+                title="Información del ciclista">
+                Ciclista
+            </a>
+            <a href="equipo.html"
+                title="Información del equipo">
+                Equipo
+            </a>
+            <a href="etapa.html"
+                title="Información de la etapa">
+                Etapa
+            </a>
+            <a href="meteorologia.html"
+                title="Informacion de la meteorologia">
+                Meteorología
+            </a>
+            <a href="clasificaciones.php"
+                title="Clasificaciones">
+                Clasificaciones
+            </a>
+            <a href="juegos.html"
+                title="Juego de preguntas">
+                Juegos
+            </a>
+            <a href="ayuda.html" aria-current="page"
+                title="Ayuda del proyecto">
+                Ayuda
+            </a>
+        </nav>
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+
+        <a href="php/admin.php"
+            title="Administración">
+            <img src="multimedia/admin.png" alt="icono admin"
+                width="16" height="16" />
+            Admin
+        </a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página principal">Inicio</a></li>
+            <li>&gt;&gt;</li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+
+    <main>
+
+    <h2>Ayuda</h2>
+
+    <section>
+        <h3>Inicio</h3>
+        <p>
+            Página principal del proyecto. Además del encabezado con el menú de navegación y el pie de página con los datos del autor, incluye un carrusel de fotografías de La Vuelta Ciclista a España 2026 obtenidas del servicio web de Flickr mediante jQuery, que cambia de imagen automáticamente cada 3 segundos, y debajo una sección de noticias sobre la Vuelta y el equipo RED BULL - BORA - HANSGROHE obtenidas de TheNewsApi mediante fetch().
+        </p>
+    </section>
+
+    <section>
+        <h3>Ciclista</h3>
+        <p>
+            Ficha de Gianni Vermeersch, ciclista del equipo RED BULL - BORA - HANSGROHE: datos personales, fotografía adaptable al tamaño de pantalla, equipos en los que ha corrido, resultados de la temporada 2025 y, en la sección Multimedia, un enlace al equipo, un vídeo de su presentación y un audio sobre su historia.
+        </p>
+    </section>
+    <section>
+        <h3>Equipo</h3>
+        <p>
+            Alineación real del equipo RED BULL - BORA - HANSGROHE en La Vuelta 2026, leída desde un fichero JSON mediante JavaScript. Muestra una tarjeta por corredor, ordenadas por dorsal, con nombre, dorsal, fecha de nacimiento y nacionalidad.
+        </p>
+    </section>
+    <section>
+        <h3>Etapa</h3>
+        <p>
+            Información de la etapa 10 (Alcaraz - Elche de la Sierra), cargada desde un archivo XML local seleccionado por el usuario mediante el API File de HTML5: datos generales, clasificaciones (de etapa, general y por equipos), multimedia, gráfico de altimetría y un mapa dinámico (Leaflet) con el recorrido de la etapa y el punto de salida, leído del archivo etapa.kml mediante fetch(). Todo el contenido se genera dinámicamente con JavaScript utilizando las clases Etapa y CargadorKML.
+        </p>
+        <p>
+            El mapa dinámico lo genera la biblioteca externa Leaflet. Su marcado puede producir errores y advertencias en el validador HTML del W3C y errores de accesibilidad. Al tratarse de código de un servicio externo no se pueden corregir, por lo que se documentan aquí.
+        </p>
+    </section>
+    <section>
+        <h3>Meteorología</h3>
+        <p>
+            Tiempo meteorológico actual en la ciudad de salida de la etapa (Alcaraz), obtenido mediante una llamada AJAX con jQuery al servicio web OpenWeatherMap en formato XML: temperatura, sensación térmica, humedad, presión atmosférica, viento y horas de salida y puesta del sol, generado dinámicamente mediante JavaScript utilizando una clase Ciudad.
+        </p>
+    </section>
+    <section>
+        <h3>Clasificaciones</h3>
+        <p>
+            Clasificación oficial de la etapa, clasificación general individual y clasificación general por equipos tras la última etapa cargada en la base de datos, generadas dinámicamente con PHP a partir de los datos almacenados en MySQL.
+        </p>
+    </section>
+    <section>
+        <h3>Juegos</h3>
+        <p>
+            Juego de preguntas sobre la etapa 10 (Alcaraz - Elche de la Sierra), con un formulario con distintos tipos de campos para responder. Al enviarlo, se corrigen las respuestas con JavaScript y se muestra la puntuación obtenida.
+        </p>
+    </section>
+    <section>
+        <h3>Admin</h3>
+        <p>
+            Zona privada de administración, accesible desde el enlace Admin situado junto al buscador en todas las páginas. Está desarrollada en PHP siguiendo el patrón Modelo-Vista-Controlador y protegida con usuario y contraseña. Una vez autenticado, el administrador puede crear, reinicializar y borrar la base de datos MySQL, cargar en ella las etapas (CSV), los equipos y corredores (JSON) y los abandonos (XML), y obtener mediante scraping las clasificaciones de las etapas hasta la etapa indicada. Esos datos son los que muestra la página Clasificaciones.
+        </p>
+    </section>
+    <section>
+        <h3>Ayuda</h3>
+        <p>
+            Este documento proporciona información sobre las distintas
+            páginas del proyecto LaVuelta2026 y explica el funcionamiento
+            general de la aplicación.
+        </p>
+        <p>
+            Todas las páginas incluyen, debajo de la cabecera, un buscador que resalta en amarillo las coincidencias de texto dentro de la página actual. En pantallas de móvil o tablet, el menú de navegación de la cabecera se oculta y se abre pulsando el botón junto al título.
+        </p>
+    </section>
+
+    </main>
+
+    <footer>
+
+        <p>Jean Carlo Garzón Ramírez</p>
+
+        <address>
+            <a href="mailto:uo299742@uniovi.es">
+                uo299742@uniovi.es
+            </a>
+        </address>
+
+    </footer>
+</body>
+</html>
