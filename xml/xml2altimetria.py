@@ -244,6 +244,8 @@ class Xml2Altimetria(object):
             self.ns
         )
 
+        puntosConNombre = []
+
         for punto in puntos:
 
             distancia = float(
@@ -263,6 +265,22 @@ class Xml2Altimetria(object):
             datos.append(
                 (distancia, altitud)
             )
+
+            # Los puntos anónimos pueden tener nombre (localidades del libro de ruta)
+            nombrePunto = punto.find(
+                "u:nombre",
+                self.ns
+            )
+
+            if nombrePunto is not None:
+
+                puntosConNombre.append(
+                    {
+                        "nombre": nombrePunto.text,
+                        "distancia": distancia,
+                        "altitud": altitud
+                    }
+                )
 
         hitos = self.leerHitos()
 
@@ -512,6 +530,41 @@ class Xml2Altimetria(object):
                 tamanoFuente=12,
                 alineacion="middle",
                 color=colorHito,
+                anguloRotacion=-30
+            )
+
+        # --- Puntos anónimos con nombre (localidades por las que pasa la etapa) ---
+
+        for punto in puntosConNombre:
+
+            x = x_a_pixel(punto["distancia"])
+            y = altitud_a_pixel(punto["altitud"])
+
+            svg.addLine(
+                x,
+                y,
+                x,
+                y - 18,
+                "goldenrod",
+                1,
+                discontinua=True
+            )
+
+            svg.addCircle(
+                x,
+                y,
+                4,
+                "goldenrod"
+            )
+
+            svg.addText(
+                punto["nombre"]
+                + " (" + str(round(punto["altitud"])) + " m)",
+                x,
+                y - 23,
+                tamanoFuente=12,
+                alineacion="middle",
+                color="goldenrod",
                 anguloRotacion=-30
             )
 

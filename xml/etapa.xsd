@@ -49,6 +49,7 @@
 
     <xs:complexType name="tipoPunto">
         <xs:sequence>
+            <xs:element name="nombre" type="xs:string" minOccurs="0"/>
             <xs:element name="distancia" type="tipoMedidaDecimal"/>
             <xs:element name="coordenadas" type="tipoCoordenadas"/>
         </xs:sequence>

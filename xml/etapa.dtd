@@ -48,7 +48,7 @@
 <!ATTLIST hito tipo CDATA #REQUIRED>
 
 <!ELEMENT puntosAnonimos (punto*)>
-<!ELEMENT punto (distancia, coordenadas)>
+<!ELEMENT punto (nombre?, distancia, coordenadas)>
 
 <!ELEMENT distancia (#PCDATA)>
 <!ATTLIST distancia unidad CDATA #REQUIRED>

@@ -94,11 +94,12 @@
             </coordenadas>
         </punto>
         <punto>
-            <distancia unidad="km">5.0</distancia>
+            <nombre>Reolid</nombre>
+            <distancia unidad="km">6.2</distancia>
             <coordenadas>
                 <longitud unidad="grados">-2.545594</longitud>
                 <latitud unidad="grados">38.664487</latitud>
-                <altitud unidad="m">875</altitud>
+                <altitud unidad="m">840</altitud>
             </coordenadas>
         </punto>
         <punto>
@@ -142,6 +143,7 @@
             </coordenadas>
         </punto>
         <punto>
+            <nombre>Riópar</nombre>
             <distancia unidad="km">33.0</distancia>
             <coordenadas>
                 <longitud unidad="grados">-2.4200</longitud>
@@ -214,11 +216,12 @@
             </coordenadas>
         </punto>
         <punto>
-            <distancia unidad="km">80.0</distancia>
+            <nombre>Aýna</nombre>
+            <distancia unidad="km">79.3</distancia>
             <coordenadas>
                 <longitud unidad="grados">-2.072114</longitud>
                 <latitud unidad="grados">38.554783</latitud>
-                <altitud unidad="m">830</altitud>
+                <altitud unidad="m">689</altitud>
             </coordenadas>
         </punto>
         <punto>
