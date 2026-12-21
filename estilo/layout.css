@@ -200,6 +200,12 @@ header > button {
     main > section > div {
         width: 100%;
     }
+
+    /* Especificidad: 002 */
+    main pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+    }
 }
 
 /* Especificidad: 001 */
